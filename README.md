@@ -359,6 +359,7 @@ The detected faces are displayed with:
 - Face labels
 
 The webcam detection window closes when the ESC key is pressed.
+<img width="792" height="625" alt="image" src="https://github.com/user-attachments/assets/aa0d4004-1fdf-451b-b0b3-8450dca42988" />
 
 ---
 
